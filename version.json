@@ -1,1 +1,1 @@
-{"app":"pokefolio-local","version":"2.1.0","note":"公開版採本機行情，外部參考圖預設關閉。更新前請先儲存。"}
+{"app": "pokefolio-local", "version": "2.2.0", "note": "新增本機復原、加密 JSON 及選用的 Google Drive 備份。請先儲存正在編輯的卡片。"}
