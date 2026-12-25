@@ -1,1 +1,1 @@
-{"app": "pokefolio-local", "version": "2.2.1", "note": "新增 Google Drive 備份教學，說明如何確認上傳、自動備份及換機還原。"}
+{"app": "pokefolio-local", "version": "2.2.2", "note": "手機換機可直接載入雲端收藏。同一分頁重新整理後，可在授權有效時恢復 Google Drive 連線。"}
