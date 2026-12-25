@@ -1,4 +1,4 @@
-const VERSION='2.2.0',root=self.registration.scope;
+const VERSION='2.2.1',root=self.registration.scope;
 const prefix='pokefolio-local@'+root+'@',cacheName=prefix+VERSION;
 const files=['./','manifest.webmanifest','icon-192.png','icon-512.png'].map(f=>new URL(f,root).href);
 self.addEventListener('install',e=>e.waitUntil((async()=>{

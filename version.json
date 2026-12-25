@@ -1,1 +1,1 @@
-{"app": "pokefolio-local", "version": "2.2.0", "note": "新增本機復原、加密 JSON 及選用的 Google Drive 備份。請先儲存正在編輯的卡片。"}
+{"app": "pokefolio-local", "version": "2.2.1", "note": "新增 Google Drive 備份教學，說明如何確認上傳、自動備份及換機還原。"}
