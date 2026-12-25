@@ -1,1 +1,1 @@
-{"app": "pokefolio-local", "version": "2.2.2", "note": "手機換機可直接載入雲端收藏。同一分頁重新整理後，可在授權有效時恢復 Google Drive 連線。"}
+{"app": "pokefolio-local", "version": "2.2.3", "note": "修正合併最新的 Google Drive 備份後，重新整理仍反覆提示版本不同的問題。"}
